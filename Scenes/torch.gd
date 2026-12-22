@@ -6,6 +6,7 @@ extends Node2D
 @export var seed = 0
 
 func _ready() -> void:
+	light.set_deferred("visible", true)
 	var gradient_n = Gradient.new()
 	gradient_n.set_color(0, Color("3d3d3dff"))
 	gradient_n.set_color(1, Color("a3a3a3ff"))

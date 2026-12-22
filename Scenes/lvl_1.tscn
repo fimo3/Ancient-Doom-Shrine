@@ -55,12 +55,12 @@ colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_4pm53"]
 gradient = SubResource("Gradient_n84pg")
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(1, 0.5)
+fill = 2
+fill_from = Vector2(0.35746607, 0.51583713)
+fill_to = Vector2(0, 0.5565611)
 
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_4pm53"]
-polygon = PackedVector2Array(928, 480, 928, 448, 992, 448, 992, 416, 1024, 416, 1024, 352, 1153, 352, 1232.077, 349.09808, 1244, 363, 1262, 387, 1262, 621, 1150, 639, 997, 641, 926, 642, 927, 701, 1125, 764, 1311, 701, 1306, 307, 1294, 214, 1059, 226, 800, 449, 800, 480)
+polygon = PackedVector2Array(928, 480, 928, 448, 992, 448, 992, 416, 1024, 416, 1024, 352, 1153, 352, 1232.077, 349.09808, 1244, 363, 1262, 387, 1262, 621, 1150, 639, 997, 641, 846, 641, 850, 691, 1125, 764, 1311, 701, 1306, 307, 1294, 214, 1059, 226, 840, 328, 800, 449, 800, 480)
 
 [node name="Lvl 1" type="Node2D" unique_id=1899924097]
 script = ExtResource("1_0naw0")
@@ -158,6 +158,9 @@ color = Color(0.33660764, 0.3366076, 0.3366076, 1)
 
 [node name="Torches" type="Node2D" parent="Lighting" unique_id=1727842069]
 
+[node name="Torch" parent="Lighting/Torches" unique_id=1409518282 instance=ExtResource("10_5cv2k")]
+position = Vector2(350, 329)
+
 [node name="exit" type="PointLight2D" parent="Lighting" unique_id=1829466118]
 position = Vector2(1248, 501)
 scale = Vector2(12.765627, 7.875)
@@ -166,9 +169,6 @@ texture = SubResource("GradientTexture2D_4pm53")
 
 [node name="lightocculder" type="LightOccluder2D" parent="Lighting" unique_id=1074060724]
 occluder = SubResource("OccluderPolygon2D_4pm53")
-
-[node name="Torch" parent="." unique_id=1409518282 instance=ExtResource("10_5cv2k")]
-position = Vector2(350, 329)
 
 [connection signal="body_entered" from="NextLevel" to="Player" method="_on_next_lvl_trig_body_entered"]
 [connection signal="body_entered" from="Killzone" to="Player" method="_on_killzone_body_entered"]
