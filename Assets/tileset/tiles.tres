@@ -3,25 +3,95 @@
 [ext_resource type="Texture2D" uid="uid://bbeudmd0xjfrc" path="res://Assets/Images/stone.png" id="1_mo8rj"]
 [ext_resource type="Texture2D" uid="uid://bxgf4uwo5y1lp" path="res://Assets/Images/sky.png" id="2_j84hs"]
 [ext_resource type="Texture2D" uid="uid://dda5q6buex8sa" path="res://Assets/Images/aztec wall.png" id="3_58j37"]
+[ext_resource type="Texture2D" uid="uid://gmeayl32goji" path="res://Assets/Images/aztec wall lrd.png" id="3_gt7dt"]
 [ext_resource type="Texture2D" uid="uid://c184mi0qq2o8f" path="res://Assets/Images/rock_1.PNG" id="4_dit7o"]
+[ext_resource type="Texture2D" uid="uid://d1f61bujngbkm" path="res://Assets/Images/aztec wall r.png" id="4_ryq0h"]
+[ext_resource type="Texture2D" uid="uid://c0mr4kg04l4cb" path="res://Assets/Images/aztec wall rd.png" id="5_t6i3k"]
 [ext_resource type="Texture2D" uid="uid://de5o5o22j7n3t" path="res://Assets/Images/back-aztec-wall.png" id="5_xj648"]
+[ext_resource type="Texture2D" uid="uid://xciqyvsyqptc" path="res://Assets/Images/aztec wall t.png" id="6_alvla"]
 [ext_resource type="Texture2D" uid="uid://c2srjpewffeja" path="res://Assets/Images/spikeUp.PNG" id="6_j84hs"]
+[ext_resource type="Texture2D" uid="uid://b3wqhjkchyyow" path="res://Assets/Images/aztec wall td.png" id="7_1k4bb"]
+[ext_resource type="Texture2D" uid="uid://tt20t1lohntd" path="res://Assets/Images/aztec wall tl.png" id="8_0et2v"]
+[ext_resource type="Texture2D" uid="uid://2tqdn2ypuyox" path="res://Assets/Images/aztec wall tld.png" id="9_27omp"]
+[ext_resource type="Texture2D" uid="uid://fvsv51p0fbk6" path="res://Assets/Images/aztec wall tlr.png" id="10_sdl8j"]
+[ext_resource type="Texture2D" uid="uid://cac658otode3e" path="res://Assets/Images/aztec wall tr.png" id="11_bnnxu"]
+[ext_resource type="Texture2D" uid="uid://g7f653f01d3i" path="res://Assets/Images/aztec wall trd.png" id="12_q5vku"]
+[ext_resource type="Texture2D" uid="uid://bn0h25b07gn5b" path="res://Assets/Images/aztec wall tlrd.png" id="14_onukp"]
+[ext_resource type="Texture2D" uid="uid://cobciuvuf3bi8" path="res://Assets/Images/aztec wall d.png" id="18_uud4j"]
+[ext_resource type="Texture2D" uid="uid://bcjd3v7jcl35" path="res://Assets/Images/aztec wall l.png" id="19_ciole"]
+[ext_resource type="Texture2D" uid="uid://bywhvl1p7qpui" path="res://Assets/Images/aztec wall ld.png" id="20_xx8qq"]
+[ext_resource type="Texture2D" uid="uid://c14841pr7p5tg" path="res://Assets/Images/aztec wall lr.png" id="21_una11"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cop61"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_344ge"]
 texture = ExtResource("1_mo8rj")
 0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-10.431807, -8.45336, 9.892231, -9.532512, 9.172794, 9.532513, -10.072089, 9.172796)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ynf5e"]
 texture = ExtResource("2_j84hs")
 0:0/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_08h1a"]
+texture = ExtResource("3_gt7dt")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ahcqo"]
+texture = ExtResource("4_ryq0h")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_73870"]
+texture = ExtResource("5_t6i3k")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2l72b"]
+texture = ExtResource("6_alvla")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dw2fw"]
+texture = ExtResource("7_1k4bb")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_60mjr"]
+texture = ExtResource("8_0et2v")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_77qmj"]
+texture = ExtResource("9_27omp")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iavwi"]
+texture = ExtResource("10_sdl8j")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_taigs"]
+texture = ExtResource("11_bnnxu")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1tesf"]
+texture = ExtResource("12_q5vku")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hptm8"]
 texture = ExtResource("3_58j37")
 0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-10.431807, -8.45336, 9.892231, -9.532512, 9.172794, 9.532513, -10.072089, 9.172796)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_reuh2"]
+texture = ExtResource("14_onukp")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d1ilt"]
 texture = ExtResource("4_dit7o")
@@ -35,6 +105,26 @@ texture = ExtResource("5_xj648")
 texture = ExtResource("6_j84hs")
 0:0/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i2af2"]
+texture = ExtResource("18_uud4j")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x2xiw"]
+texture = ExtResource("19_ciole")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_305k8"]
+texture = ExtResource("20_xx8qq")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pk1qg"]
+texture = ExtResource("21_una11")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
 [resource]
 physics_layer_0/collision_layer = 1
 physics_layer_0/physics_material = SubResource("PhysicsMaterial_cop61")
@@ -44,3 +134,18 @@ sources/2 = SubResource("TileSetAtlasSource_hptm8")
 sources/3 = SubResource("TileSetAtlasSource_d1ilt")
 sources/4 = SubResource("TileSetAtlasSource_6iyac")
 sources/5 = SubResource("TileSetAtlasSource_58j37")
+sources/6 = SubResource("TileSetAtlasSource_i2af2")
+sources/7 = SubResource("TileSetAtlasSource_x2xiw")
+sources/8 = SubResource("TileSetAtlasSource_305k8")
+sources/9 = SubResource("TileSetAtlasSource_pk1qg")
+sources/10 = SubResource("TileSetAtlasSource_08h1a")
+sources/11 = SubResource("TileSetAtlasSource_ahcqo")
+sources/12 = SubResource("TileSetAtlasSource_73870")
+sources/13 = SubResource("TileSetAtlasSource_2l72b")
+sources/14 = SubResource("TileSetAtlasSource_dw2fw")
+sources/15 = SubResource("TileSetAtlasSource_60mjr")
+sources/16 = SubResource("TileSetAtlasSource_77qmj")
+sources/17 = SubResource("TileSetAtlasSource_iavwi")
+sources/18 = SubResource("TileSetAtlasSource_taigs")
+sources/19 = SubResource("TileSetAtlasSource_1tesf")
+sources/21 = SubResource("TileSetAtlasSource_reuh2")
