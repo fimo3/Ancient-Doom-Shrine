@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://cdousgbdyey45"]
+
+[ext_resource type="Script" uid="uid://dk11usou72b1y" path="res://Scenes/torch.gd" id="1_h1t0l"]
+[ext_resource type="Texture2D" uid="uid://bnu3m5ked5bs4" path="res://Assets/Images/torch.png" id="1_wced7"]
+
+[sub_resource type="Gradient" id="Gradient_1gl1i"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_068ny"]
+noise_type = 3
+offset = Vector3(528.3, 333.33, 0)
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_13jlh"]
+width = 600
+height = 600
+noise = SubResource("FastNoiseLite_068ny")
+color_ramp = SubResource("Gradient_1gl1i")
+
+[sub_resource type="Gradient" id="Gradient_wced7"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_13jlh"]
+gradient = SubResource("Gradient_wced7")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0, 0.6923077)
+
+[sub_resource type="Animation" id="Animation_wced7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PointLight2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("NoiseTexture2D_13jlh")]
+}
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_h1t0l"]
+seed = 1
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_wced7"]
+noise = SubResource("FastNoiseLite_h1t0l")
+
+[sub_resource type="Animation" id="Animation_h1t0l"]
+resource_name = "torch_tingly"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PointLight2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [SubResource("NoiseTexture2D_wced7"), SubResource("NoiseTexture2D_13jlh"), SubResource("NoiseTexture2D_wced7")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_beu3c"]
+_data = {
+&"RESET": SubResource("Animation_wced7"),
+&"torch_tingly": SubResource("Animation_h1t0l")
+}
+
+[node name="Torch" type="Node2D" unique_id=1409518282]
+script = ExtResource("1_h1t0l")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=61376084]
+scale = Vector2(0.54545456, 0.54545456)
+texture = ExtResource("1_wced7")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1689612559]
+position = Vector2(0, -24)
+blend_mode = 2
+texture = SubResource("NoiseTexture2D_13jlh")
+
+[node name="PointLight2D2" type="PointLight2D" parent="." unique_id=1368805791]
+visible = false
+position = Vector2(0, -24)
+scale = Vector2(12.25, 12.25)
+texture = SubResource("GradientTexture2D_13jlh")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=936506813]
+libraries/ = SubResource("AnimationLibrary_beu3c")

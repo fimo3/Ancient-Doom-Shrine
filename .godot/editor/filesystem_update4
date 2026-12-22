@@ -1,0 +1,7 @@
+res://Scenes/main.tscn
+res://Assets/tileset/tiles.tres
+res://Scripts/ambient_noise.gd
+res://Scenes/torch.tscn
+res://Scenes/torch.gd
+res://Scenes/lvl_1.tscn
+res://Scenes/player.tscn

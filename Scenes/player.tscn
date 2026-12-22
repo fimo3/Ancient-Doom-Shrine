@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bxx4n87d1csa3"]
+
+[ext_resource type="Script" uid="uid://y27jjq8htugu" path="res://Scripts/player.gd" id="1_v0iea"]
+[ext_resource type="Texture2D" uid="uid://dlyw2m0h2t0s8" path="res://Assets/Images/symbol i guess.PNG" id="2_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://c7qf1rebqhh1r" path="res://Assets/Images/helmet-no-back.png" id="3_6t5aa"]
+[ext_resource type="Texture2D" uid="uid://bnu3m5ked5bs4" path="res://Assets/Images/torch.png" id="4_vgqql"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kry3j"]
+size = Vector2(48, 44)
+
+[node name="Player" type="CharacterBody2D" unique_id=1765631453]
+script = ExtResource("1_v0iea")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1939852639]
+position = Vector2(9.23872e-07, -6.2584877e-07)
+scale = Vector2(0.09736308, 0.098214276)
+texture = ExtResource("2_cvnsp")
+
+[node name="Helmet" type="Sprite2D" parent="." unique_id=2093705272]
+visible = false
+position = Vector2(1, -29)
+scale = Vector2(0.08, 0.08)
+texture = ExtResource("3_6t5aa")
+
+[node name="Torch" type="Sprite2D" parent="." unique_id=414829926]
+position = Vector2(-25.000002, 5.0000014)
+rotation = -0.38731834
+scale = Vector2(0.18096818, 0.18096821)
+texture = ExtResource("4_vgqql")
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=487493625]
+shape = SubResource("RectangleShape2D_kry3j")

@@ -1,0 +1,223 @@
+[gd_scene format=3 uid="uid://dfyl4hfwy404i"]
+
+[ext_resource type="Script" uid="uid://bjfxk77adt51d" path="res://Scripts/pause_menu.gd" id="1_vmyb1"]
+[ext_resource type="FontFile" uid="uid://bj7ccaxnfgxff" path="res://Assets/font/Aztec-Regular.otf" id="2_myy0f"]
+[ext_resource type="Texture2D" uid="uid://f5fsakvscw7k" path="res://Assets/Images/resume.png" id="3_sjs17"]
+[ext_resource type="Texture2D" uid="uid://cupcxaki35n0r" path="res://Assets/Images/options.png" id="4_u8tnp"]
+[ext_resource type="Texture2D" uid="uid://dhni2xccw5wxy" path="res://Assets/Images/quit.png" id="5_stj27"]
+[ext_resource type="Texture2D" uid="uid://c8r5v7gsau1ho" path="res://Assets/Images/ornament1.png" id="6_myy0f"]
+[ext_resource type="Texture2D" uid="uid://3jbub4u1njsr" path="res://Assets/Images/ornament2.png" id="7_sjs17"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vmyb1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4pm53"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2bgkh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4ppgc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rqt7h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_beira"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u8tnp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dit1f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sjs17"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_myy0f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ooirr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hwlfa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2jh0f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_17wo5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_io8ak"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_22gvc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qxr8y"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i2lff"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i34qk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hlnvy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iu3sr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_thpqk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_flwxd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_adomp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_exbek"]
+
+[node name="Pause Menu" type="CanvasLayer" unique_id=607224404]
+script = ExtResource("1_vmyb1")
+
+[node name="Panel" type="Panel" parent="." unique_id=323139228]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_vmyb1")
+
+[node name="Container" type="ColorRect" parent="Panel" unique_id=549088429]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.25
+anchor_top = 0.215
+anchor_right = 0.749
+anchor_bottom = 0.78400004
+offset_left = -0.1850586
+offset_top = -0.3199768
+offset_right = 0.15197754
+offset_bottom = -0.03201294
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.72721016, 0.49861282, 9.62615e-07, 1)
+
+[node name="TitleShadow" type="TextEdit" parent="Panel" unique_id=1889781393]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.404
+anchor_top = 0.26500002
+anchor_right = 0.59400004
+anchor_bottom = 0.5
+offset_left = -0.40802002
+offset_top = 0.27999878
+offset_right = -0.2880249
+offset_bottom = -2.0
+theme_override_colors/font_color = Color(0.5137255, 0.36862746, 0, 1)
+theme_override_colors/font_readonly_color = Color(0.5137255, 0.36862746, 0, 1)
+theme_override_fonts/font = ExtResource("2_myy0f")
+theme_override_font_sizes/font_size = 72
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4pm53")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2bgkh")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_4ppgc")
+text = "Paused
+"
+editable = false
+scroll_fit_content_height = true
+scroll_fit_content_width = true
+
+[node name="Title" type="TextEdit" parent="Panel" unique_id=1506149569]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.409
+anchor_top = 0.259
+anchor_right = 0.596
+anchor_bottom = 0.49100003
+offset_left = -0.48928833
+offset_top = 0.2959442
+offset_right = 0.08666992
+offset_bottom = -0.040100098
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_myy0f")
+theme_override_font_sizes/font_size = 72
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4pm53")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2bgkh")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_4ppgc")
+text = "Paused
+"
+editable = false
+scroll_fit_content_height = true
+scroll_fit_content_width = true
+
+[node name="Resume" type="Button" parent="Panel" unique_id=1598700204]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.411
+anchor_top = 0.41000003
+anchor_right = 0.58500004
+anchor_bottom = 0.51500005
+offset_left = 0.5279846
+offset_top = 0.120025635
+offset_right = 0.079956055
+offset_bottom = 0.08001709
+theme_override_styles/normal = SubResource("StyleBoxEmpty_rqt7h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_beira")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_u8tnp")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_dit1f")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_sjs17")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_myy0f")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_ooirr")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_hwlfa")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_2jh0f")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_17wo5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_io8ak")
+icon = ExtResource("3_sjs17")
+
+[node name="Options" type="Button" parent="Panel" unique_id=1171604159]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.411
+anchor_top = 0.518
+anchor_right = 0.58500004
+anchor_bottom = 0.623
+offset_left = 0.5279846
+offset_top = 0.1362915
+offset_right = 0.079956055
+offset_bottom = 0.09628296
+theme_override_styles/normal = SubResource("StyleBoxEmpty_22gvc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qxr8y")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_i2lff")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i34qk")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hlnvy")
+icon = ExtResource("4_u8tnp")
+
+[node name="Quit" type="Button" parent="Panel" unique_id=2082472697]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.411
+anchor_top = 0.62600005
+anchor_right = 0.58500004
+anchor_bottom = 0.731
+offset_left = 0.5279846
+offset_top = 0.15200806
+offset_right = 0.079956055
+offset_bottom = 0.11203003
+theme_override_styles/normal = SubResource("StyleBoxEmpty_iu3sr")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_thpqk")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_flwxd")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_adomp")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_exbek")
+icon = ExtResource("5_stj27")
+
+[node name="Ornament1" type="TextureRect" parent="Panel" unique_id=1628806093]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.39100003
+anchor_top = -0.076000005
+anchor_right = 0.99500006
+anchor_bottom = 1.09
+offset_left = -0.43200684
+offset_top = -0.2519989
+offset_right = 503.7599
+offset_bottom = 444.18
+scale = Vector2(0.58, 0.63)
+texture = ExtResource("6_myy0f")
+
+[node name="Ornament2" type="TextureRect" parent="Panel" unique_id=61381844]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.076000005
+anchor_right = 0.605
+anchor_bottom = 1.09
+offset_top = 0.2480011
+offset_right = 503.03998
+offset_bottom = 444.68
+scale = Vector2(0.58, 0.63)
+texture = ExtResource("7_sjs17")
+
+[connection signal="button_up" from="Panel/Resume" to="." method="_on_resume_button_up"]
+[connection signal="button_up" from="Panel/Options" to="." method="_on_options_button_up"]
+[connection signal="button_up" from="Panel/Quit" to="." method="_on_quit_button_up"]

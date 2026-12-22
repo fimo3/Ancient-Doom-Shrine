@@ -1,0 +1,22 @@
+[gd_resource type="AudioBusLayout" format=3 uid="uid://civlgsg5vq10a"]
+
+[sub_resource type="AudioEffectAmplify" id="AudioEffectAmplify_ewer2"]
+resource_name = "Amplify"
+volume_db = -7.63
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_ewer2"]
+resource_name = "Reverb"
+room_size = 1.0
+damping = 0.22
+
+[resource]
+bus/1/name = &"amplify+reverb"
+bus/1/solo = false
+bus/1/mute = false
+bus/1/bypass_fx = false
+bus/1/volume_db = 6.0199986
+bus/1/send = &"Master"
+bus/1/effect/0/effect = SubResource("AudioEffectAmplify_ewer2")
+bus/1/effect/0/enabled = true
+bus/1/effect/1/effect = SubResource("AudioEffectReverb_ewer2")
+bus/1/effect/1/enabled = true

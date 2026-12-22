@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cpxay7o4r276p"]
+
+[ext_resource type="Texture2D" uid="uid://bbutnqefaxilm" path="res://Assets/Images/cursor-tie.png" id="1_dev0r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4pm53"]
+size = Vector2(28, 28)
+
+[sub_resource type="Gradient" id="Gradient_h1bgf"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_dev0r"]
+gradient = SubResource("Gradient_h1bgf")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.85897434, 0.17521368)
+
+[node name="Mouse" type="CharacterBody2D" unique_id=591502726]
+collision_layer = 2
+collision_mask = 2
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=437374533]
+shape = SubResource("RectangleShape2D_4pm53")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=768865349]
+
+[node name="CursorTie" type="Sprite2D" parent="." unique_id=1949488658]
+position = Vector2(8.6426735e-07, 4.6789646e-06)
+scale = Vector2(0.28, 0.28)
+texture = ExtResource("1_dev0r")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=369802514]
+scale = Vector2(1.3750001, 1.30678)
+texture = SubResource("GradientTexture2D_dev0r")

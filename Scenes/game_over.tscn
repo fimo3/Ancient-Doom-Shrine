@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://cxhqe4igb58t1"]
+
+[ext_resource type="Texture2D" uid="uid://lgj6w0wy5m5p" path="res://Assets/Images/game_over.png" id="1_8fo1c"]
+[ext_resource type="Script" uid="uid://bhb5olo8771sl" path="res://Scripts/game_over.gd" id="1_ek8ke"]
+[ext_resource type="Texture2D" uid="uid://8vd60so2v6gi" path="res://Assets/Images/retry.png" id="2_ek8ke"]
+[ext_resource type="Texture2D" uid="uid://bkt32kl0nnkcl" path="res://Assets/Images/helmet.png" id="2_eoghk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4pm53"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4ppgc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rqt7h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_beira"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s0o3x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dit1f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h3lfa"]
+
+[sub_resource type="Animation" id="Animation_ek8ke"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0.6862745, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_eoghk"]
+resource_name = "change background color"
+length = 6.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8333333, 2, 2.9666667, 4, 4.9666667, 5.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 0.6862745, 0, 1), Color(0.5549003, 0.7701268, 0, 1), Color(0.6891445, 0.0034386534, 0.9686317, 1), Color(5.4869056e-06, 0.87716526, 0.73556095, 1), Color(0.92665416, 0.35829505, 2.8493405e-05, 1), Color(1, 0.26400146, 0.37170193, 1), Color(1, 0.6862745, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_14u15"]
+_data = {
+&"RESET": SubResource("Animation_ek8ke"),
+&"change background color": SubResource("Animation_eoghk")
+}
+
+[node name="gameOver" type="Control" unique_id=22587504]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.003
+offset_left = 1.0
+offset_right = 1.0
+offset_bottom = 0.05596924
+script = ExtResource("1_ek8ke")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1250387616]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0270001
+anchor_bottom = 1.085
+offset_right = -0.10412598
+offset_bottom = -0.25
+color = Color(1, 0.6862745, 0, 1)
+
+[node name="Helmets" type="CPUParticles2D" parent="." unique_id=1403100591]
+position = Vector2(592, -208)
+texture = ExtResource("2_eoghk")
+lifetime = 2.5
+emission_shape = 3
+emission_rect_extents = Vector2(622.49, 2.51)
+angular_velocity_min = -200.0
+angular_velocity_max = 200.0
+scale_amount_min = 0.1
+scale_amount_max = 0.2
+
+[node name="GameOver" type="TextureRect" parent="." unique_id=34456116]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.036000002
+anchor_top = 0.038000003
+anchor_right = 0.569
+anchor_bottom = 0.9850001
+offset_left = -0.47200394
+offset_top = 0.29999733
+offset_right = 585.51196
+offset_bottom = 584.74994
+scale = Vector2(0.5125, 0.5125)
+texture = ExtResource("1_8fo1c")
+
+[node name="Retry" type="Button" parent="." unique_id=729012032]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.674
+anchor_top = 0.48000002
+anchor_right = 0.84700006
+anchor_bottom = 0.586
+offset_left = -0.44799805
+offset_right = 0.2559204
+offset_bottom = 0.099975586
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4pm53")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_4ppgc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_rqt7h")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_beira")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_s0o3x")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_dit1f")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h3lfa")
+icon = ExtResource("2_ek8ke")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=266422736]
+libraries/ = SubResource("AnimationLibrary_14u15")
+
+[connection signal="button_down" from="Retry" to="." method="_on_retry_button_down"]

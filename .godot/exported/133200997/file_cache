@@ -1,0 +1,10 @@
+res://Assets/tileset/tiles.tres::d12e4c8f109cc0b6f82d8b1ab3d0518d::1789930695::res://.godot/exported/133200997/export-f798a34185e0d386388884f0c98fd8fe-tiles.res
+res://Scenes/game_over.tscn::034892aed5351242a47ea640af4480f4::1789931092::res://.godot/exported/133200997/export-33c320c97f44f546398d5119030678b4-game_over.scn
+res://Scenes/lvl_1.tscn::7c32d59910094824e8b20b01cd9dad6a::1789934282::res://.godot/exported/133200997/export-1c90d1059b603bef9af7ea2128ca4267-lvl_1.scn
+res://Scenes/main.tscn::fc21047996a14a9413f7cd185c18bf45::1789933552::res://.godot/exported/133200997/export-2ddd04d543d5858e7f20c9299a8b5096-main.scn
+res://Scenes/main_screen.tscn::6e1374536a660bde4bb02f16d8ba7372::1789504003::res://.godot/exported/133200997/export-0b6b8ad440350d8210d0bb81c07a39d1-main_screen.scn
+res://Scenes/mouse.tscn::e246655ad45b7bf26852d213841c6ddd::1789912410::res://.godot/exported/133200997/export-1f04bae3bdcd8423068b57b628a4cea1-mouse.scn
+res://Scenes/options.tscn::0a8d36d02f853d4e2382c5cdeb9bef87::1789563627::res://.godot/exported/133200997/export-c5aef61c95e74d91918288704aa47502-options.scn
+res://Scenes/pause_menu.tscn::c22c24a9138898e332ab4931d261306f::1789918468::res://.godot/exported/133200997/export-e3d0420ddeb812b15edf3553f5556843-pause_menu.scn
+res://Scenes/player.tscn::f9470630c57246a529d01e3ae948a34e::1789781587::res://.godot/exported/133200997/export-1753c997600d68ab5d20ae99fddb15c6-player.scn
+res://Scenes/the_end.tscn::3df8a6739aa2c930eeb5f3a8aa5b48b5::1789934256::res://.godot/exported/133200997/export-4ac8e30a81bd192c1011bbe2090b4a28-the_end.scn

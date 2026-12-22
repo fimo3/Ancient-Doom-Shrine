@@ -1,0 +1,46 @@
+[gd_resource type="TileSet" format=3 uid="uid://qptj0nif2g7n"]
+
+[ext_resource type="Texture2D" uid="uid://bbeudmd0xjfrc" path="res://Assets/Images/stone.png" id="1_mo8rj"]
+[ext_resource type="Texture2D" uid="uid://bxgf4uwo5y1lp" path="res://Assets/Images/sky.png" id="2_j84hs"]
+[ext_resource type="Texture2D" uid="uid://dda5q6buex8sa" path="res://Assets/Images/aztec wall.png" id="3_58j37"]
+[ext_resource type="Texture2D" uid="uid://c184mi0qq2o8f" path="res://Assets/Images/rock_1.PNG" id="4_dit7o"]
+[ext_resource type="Texture2D" uid="uid://de5o5o22j7n3t" path="res://Assets/Images/back-aztec-wall.png" id="5_xj648"]
+[ext_resource type="Texture2D" uid="uid://c2srjpewffeja" path="res://Assets/Images/spikeUp.PNG" id="6_j84hs"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cop61"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_344ge"]
+texture = ExtResource("1_mo8rj")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-10.431807, -8.45336, 9.892231, -9.532512, 9.172794, 9.532513, -10.072089, 9.172796)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ynf5e"]
+texture = ExtResource("2_j84hs")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hptm8"]
+texture = ExtResource("3_58j37")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-10.431807, -8.45336, 9.892231, -9.532512, 9.172794, 9.532513, -10.072089, 9.172796)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d1ilt"]
+texture = ExtResource("4_dit7o")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6iyac"]
+texture = ExtResource("5_xj648")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_58j37"]
+texture = ExtResource("6_j84hs")
+0:0/0 = 0
+
+[resource]
+physics_layer_0/collision_layer = 1
+physics_layer_0/physics_material = SubResource("PhysicsMaterial_cop61")
+sources/0 = SubResource("TileSetAtlasSource_344ge")
+sources/1 = SubResource("TileSetAtlasSource_ynf5e")
+sources/2 = SubResource("TileSetAtlasSource_hptm8")
+sources/3 = SubResource("TileSetAtlasSource_d1ilt")
+sources/4 = SubResource("TileSetAtlasSource_6iyac")
+sources/5 = SubResource("TileSetAtlasSource_58j37")

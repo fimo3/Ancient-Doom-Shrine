@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://bkdw5kxwte15b"]
+
+[ext_resource type="Script" uid="uid://b7e48vo8wwvm1" path="res://Scripts/main_screen.gd" id="1_salsw"]
+[ext_resource type="Texture2D" uid="uid://vlwqlh3lkhi1" path="res://Assets/Images/start.png" id="1_wi85j"]
+[ext_resource type="Texture2D" uid="uid://cueh4fwjk4g7j" path="res://Assets/Images/semihypernova.png" id="2_salsw"]
+[ext_resource type="Texture2D" uid="uid://cupcxaki35n0r" path="res://Assets/Images/options.png" id="2_y1wm0"]
+[ext_resource type="Texture2D" uid="uid://dhni2xccw5wxy" path="res://Assets/Images/quit.png" id="3_wi85j"]
+[ext_resource type="Texture2D" uid="uid://dx0d8xkxypra0" path="res://Assets/Images/ancient doom shrine.png" id="5_qm5cq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s0o3x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_io8ak"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_057lb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i2lff"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qxr8y"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hlnvy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iu3sr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i34qk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_thpqk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_flwxd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_adomp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_exbek"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hjy44"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_456k2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wi85j"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y1wm0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qm5cq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_salsw"]
+
+[sub_resource type="Animation" id="Animation_qm5cq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("title+buttons/AncientDoomShrine:offset_top")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("title+buttons/AncientDoomShrine:offset_bottom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_salsw"]
+resource_name = "title"
+length = 8.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("title+buttons/AncientDoomShrine:offset_top")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 4, 6, 8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 17.0, 0.0, -17.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("title+buttons/AncientDoomShrine:offset_bottom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2, 4, 6, 8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 17.0, 0.0, -17.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_heolw"]
+_data = {
+&"RESET": SubResource("Animation_qm5cq"),
+&"title": SubResource("Animation_salsw")
+}
+
+[node name="Main Screen" type="Control" unique_id=1912372886]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_salsw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=507814347]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0040001
+anchor_bottom = 1.0090001
+offset_right = 0.39196777
+offset_bottom = 0.16796875
+color = Color(0.49411765, 1, 1, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1164908202]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.017
+anchor_top = -0.367
+anchor_right = 1.024
+anchor_bottom = 1.485
+offset_left = -0.41599846
+offset_top = -0.18399048
+offset_right = 0.3519287
+offset_bottom = -0.2800293
+texture = ExtResource("2_salsw")
+
+[node name="title+buttons" type="Control" parent="." unique_id=1965381689]
+layout_mode = 1
+anchor_right = 1.003
+anchor_bottom = 1.006
+offset_right = 0.5439453
+offset_bottom = 0.11199951
+
+[node name="AncientDoomShrine" type="TextureRect" parent="title+buttons" unique_id=597563958]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.222
+anchor_top = 0.051
+anchor_right = 0.778
+anchor_bottom = 0.7
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_qm5cq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Container" type="HBoxContainer" parent="title+buttons" unique_id=1116349215]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.231
+anchor_top = 0.76500005
+anchor_right = 0.767
+anchor_bottom = 0.87
+offset_top = -3.0517578e-05
+offset_right = 0.38397217
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="Start" type="Button" parent="title+buttons/Container" unique_id=648293133]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s0o3x")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_io8ak")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_057lb")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_i2lff")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_qxr8y")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_hlnvy")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_iu3sr")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i34qk")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_thpqk")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_flwxd")
+icon = ExtResource("1_wi85j")
+
+[node name="Options" type="Button" parent="title+buttons/Container" unique_id=709501832]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_adomp")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_exbek")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_hjy44")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_456k2")
+icon = ExtResource("2_y1wm0")
+
+[node name="Quit" type="Button" parent="title+buttons/Container" unique_id=1552688771]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_wi85j")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_y1wm0")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_qm5cq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_salsw")
+icon = ExtResource("3_wi85j")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=585566453]
+libraries/ = SubResource("AnimationLibrary_heolw")

@@ -1,0 +1,14 @@
+AudioStreamPlayer2D
+Node2D
+TextEdit
+Control
+ColorRect
+Sprite2D
+LightOccluder2D
+PointLight2D
+CanvasModulate
+AnimationPlayer
+Button
+TextureRect
+AnimationTree
+CollisionShape2D

@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://du0ed5hsgphu0"]
+
+[ext_resource type="Texture2D" uid="uid://cupcxaki35n0r" path="res://Assets/Images/options.png" id="1_prnvy"]
+[ext_resource type="Script" uid="uid://cwx6b7xlg1orc" path="res://Scripts/options.gd" id="1_qyyw6"]
+[ext_resource type="Texture2D" uid="uid://b27fyfwrryr20" path="res://Assets/Images/back_button.png" id="3_ww8vx"]
+[ext_resource type="FontFile" uid="uid://bj7ccaxnfgxff" path="res://Assets/font/Aztec-Regular.otf" id="4_ww8vx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4pm53"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2bgkh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4ppgc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rqt7h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_beira"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s0o3x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dit1f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h3lfa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yd0k8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ooirr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hwlfa"]
+
+[node name="Options" type="Control" unique_id=2081300537]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qyyw6")
+
+[node name="Background" type="ColorRect" parent="." unique_id=271382827]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.019
+anchor_bottom = 1.026
+offset_right = 0.11193848
+offset_bottom = 0.15197754
+color = Color(0, 0.7411765, 1, 1)
+
+[node name="Title" type="Control" parent="." unique_id=619413702]
+layout_mode = 1
+anchor_right = 0.035
+anchor_bottom = 0.062000003
+offset_right = -0.3199997
+offset_bottom = -0.1760025
+
+[node name="Options" type="Sprite2D" parent="Title" unique_id=779328907]
+position = Vector2(213.88235, 88.5)
+scale = Vector2(1.8088236, 1.8088236)
+texture = ExtResource("1_prnvy")
+
+[node name="Back" type="Button" parent="." unique_id=1030924468]
+layout_mode = 0
+offset_left = 1036.0
+offset_top = 30.0
+offset_right = 1136.0
+offset_bottom = 130.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4pm53")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2bgkh")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_4ppgc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_rqt7h")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_beira")
+icon = ExtResource("3_ww8vx")
+
+[node name="Segments" type="HSlider" parent="." unique_id=1319330723]
+layout_mode = 0
+offset_left = 73.0
+offset_top = 173.0
+offset_right = 428.0
+offset_bottom = 189.0
+min_value = 2.0
+max_value = 20.0
+value = 20.0
+
+[node name="RopeSegmentsWritten" type="TextEdit" parent="." unique_id=422137155]
+layout_mode = 0
+offset_left = 434.0
+offset_top = 163.0
+offset_right = 618.0
+offset_bottom = 195.0
+theme_override_colors/font_readonly_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_fonts/font = ExtResource("4_ww8vx")
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s0o3x")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_dit1f")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_h3lfa")
+text = "Rope Segments"
+editable = false
+context_menu_enabled = false
+emoji_menu_enabled = false
+shortcut_keys_enabled = false
+selecting_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+middle_mouse_paste_enabled = false
+empty_selection_clipboard_enabled = false
+
+[node name="SegmentValue" type="TextEdit" parent="." unique_id=1862191529]
+layout_mode = 0
+offset_left = 41.0
+offset_top = 162.0
+offset_right = 73.0
+offset_bottom = 201.0
+tooltip_text = "Rope Segments"
+tooltip_auto_translate_mode = 1
+theme_override_colors/font_readonly_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_fonts/font = ExtResource("4_ww8vx")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yd0k8")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ooirr")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_hwlfa")
+text = "2"
+editable = false
+context_menu_enabled = false
+emoji_menu_enabled = false
+shortcut_keys_enabled = false
+selecting_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+middle_mouse_paste_enabled = false
+empty_selection_clipboard_enabled = false
+virtual_keyboard_enabled = false
