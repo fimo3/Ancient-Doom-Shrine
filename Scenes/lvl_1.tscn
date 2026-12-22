@@ -169,8 +169,6 @@ occluder = SubResource("OccluderPolygon2D_4pm53")
 
 [node name="Torch" parent="." unique_id=1409518282 instance=ExtResource("10_5cv2k")]
 position = Vector2(350, 329)
-circle_size = null
-noise_size = null
 
 [connection signal="body_entered" from="NextLevel" to="Player" method="_on_next_lvl_trig_body_entered"]
 [connection signal="body_entered" from="Killzone" to="Player" method="_on_killzone_body_entered"]
