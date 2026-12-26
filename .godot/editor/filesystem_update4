@@ -1,5 +1,2 @@
-res://Scenes/torch.tscn
-res://Assets/tileset/tiles.tres
-res://Scenes/torch.gd
 res://Scenes/lvl_1.tscn
-res://Scenes/main.tscn
+res://Assets/tileset/tiles.tres
