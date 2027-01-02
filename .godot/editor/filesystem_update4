@@ -1,0 +1,4 @@
+res://Scenes/lvl_1.tscn
+res://Assets/tileset/tiles.tres
+res://Scripts/lvl_1.gd
+res://Scenes/the_end.tscn

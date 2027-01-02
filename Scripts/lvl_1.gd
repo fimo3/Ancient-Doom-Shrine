@@ -4,13 +4,10 @@ extends Node2D
 @onready var mouse = $Mouse
 @onready var string = $rope
 @onready var pause_menu = $"Pause Menu"
-
 var mouse_center_pos
-
 @export var ROPE_POINTS = Autoload.segment_count
 @export var MAX_ROPE_SAG = 100.0
 @export var SAG_MULTIPLIER = 0.6
-
 @export var ROPE_GRAVITY = 980.0
 @export var ROPE_DAMPING = 2.0
 @export var ROPE_ITERATIONS = 12
@@ -38,7 +35,7 @@ var rope_initialized = false
 func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CONFINED_HIDDEN)
 	string.clear_points()
-	player.position = Vector2(56, 200)
+	player.position = Vector2(56, 100)
 	for i in range(ROPE_POINTS):
 		string.add_point(Vector2.ZERO)
 		rope_positions.append(Vector2.ZERO)
@@ -49,7 +46,7 @@ func _ready():
 	segment_length = player.string_length / float(ROPE_POINTS - 1)
 
 func _process(delta):
-	mouse_center_pos = mouse.global_position + Vector2(0, 16)
+	mouse_center_pos = mouse.global_position + Vector2(0, 0)
 	update_rope(delta)
 
 	if mouse.is_in_right_place and not killzones_active:
